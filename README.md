@@ -48,18 +48,18 @@
 <table>
   <tr>
     <td><img src="docs/Assets/screenshots/1111.png" alt="斗地主大厅" width="380"><br/></td>
-    <td><img src="docs/Assets/screenshots/2323" alt="斗地主选房间" width="380"><br/></td>
+    <td><img src="docs/Assets/screenshots/2323.png" alt="斗地主选房间" width="380"><br/></td>
   </tr>
   <tr>
-    <td><img src="docs/Assets/screenshots/3333" alt="斗地主打牌页面" width="380"><br/></td>
-    <td><img src="docs/Assets/screenshots/66666" alt=""380"><br/></td>
+    <td><img src="docs/Assets/screenshots/3333.png" alt="斗地主打牌页面" width="380"><br/></td>
+    <td><img src="docs/Assets/screenshots/66666.png" alt=""380"><br/></td>
   </tr>
   <tr>
-    <td><img src="docs/Assets/screenshots/77777" alt="" width="380"><br/></td>
-    <td><img src="docs/Assets/screenshots/55555" alt="" width="380"><br/></td>
+    <td><img src="docs/Assets/screenshots/77777.png" alt="" width="380"><br/></td>
+    <td><img src="docs/Assets/screenshots/55555.png" alt="" width="380"><br/></td>
   </tr>
   <tr>
-    <td><img src="docs/Assets/screenshots/44444" alt="" width="380"><br/></td>
+    <td><img src="docs/Assets/screenshots/44444.png" alt="" width="380"><br/></td>
     <td><img src="docs/Assets/screenshots/88888.png" alt="" width="380"><br/></td>
   </tr>
   <tr>
