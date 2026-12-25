@@ -1,8 +1,10 @@
-# hero-ddz-multigame-platform|斗地主·扎金花·棋牌大厅源码平台
+# 英雄斗地主 hero-ddz-multigame-platform｜斗地主·扎金花·棋牌大厅源码平台
 
 **多人在线棋牌大厅：Cocos2d-x Lua 客户端 + Erlang/OTP 多节点服务端 + PHP 运营后台 + MySQL。**
 
-简体中文 | [繁體中文](#繁體中文) | [English](#english)
+[简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
+
+**在线展示 / Live site：** [简体中文](https://alibabamayun888.github.io/ddz-zhajinhua-card-lobby/) · [繁體中文](https://alibabamayun888.github.io/ddz-zhajinhua-card-lobby/zh-TW.html) · [English](https://alibabamayun888.github.io/ddz-zhajinhua-card-lobby/en.html)
 
 ---
 
@@ -14,8 +16,6 @@
 - 牛牛、红黑大战、龙虎斗、捕鱼，一套大厅全带
 - 运营后台，能看实时数据、玩家、充值、活动
 - 部署文档 + 演示 APK，不是只有几张截图
-
-
 
 ## 七款游戏
 
@@ -44,40 +44,42 @@
 - 断线重连：房间状态快照，重连可恢复
 - 后台能用：实时统计、玩家管理、活动配置不是摆设
 
+## 界面预览
 
 <table>
   <tr>
-    <td><img src="docs/assets/Screenshots/1111.png"><br/></td>
-    <td><img src="docs/assets/Screenshots/2323.png" ><br/></td>
+    <td><img src="docs/assets/Screenshots/1111.png" alt="英雄斗地主大厅"><br/></td>
+    <td><img src="docs/assets/Screenshots/2323.png" alt="斗地主牌局"><br/></td>
   </tr>
   <tr>
-    <td><img src="docs/assets/Screenshots/3333.png"><br/></td>
-    <td><img src="docs/assets/Screenshots/66666.png"><br/></td>
+    <td><img src="docs/assets/Screenshots/3333.png" alt="棋牌小游戏大厅"><br/></td>
+    <td><img src="docs/assets/Screenshots/66666.png" alt="游戏界面"><br/></td>
   </tr>
   <tr>
-    <td><img src="docs/assets/Screenshots/77777.png" ><br/></td>
-    <td><img src="docs/assets/Screenshots/55555.png"><br/></td>
+    <td><img src="docs/assets/Screenshots/77777.png" alt="活动界面"><br/></td>
+    <td><img src="docs/assets/Screenshots/55555.png" alt="游戏大厅"><br/></td>
   </tr>
   <tr>
-    <td><img src="docs/assets/Screenshots/44444.png"><br/></td>
-    <td><img src="docs/assets/Screenshots/88888.png"><br/></td>
+    <td><img src="docs/assets/Screenshots/444444.png" alt="结算与活动"><br/></td>
+    <td><img src="docs/assets/Screenshots/88888.png" alt="游戏界面"><br/></td>
   </tr>
   <tr>
-    <td><img src="docs/assets/Screenshots/9999.png"><br/></td>
-    <td><img src="docs/assets/Screenshots/9001.png" ><br/></td>
+    <td><img src="docs/assets/Screenshots/9999.png" alt="游戏桌面"><br/></td>
+    <td><img src="docs/assets/Screenshots/9001.png" alt="游戏画面"><br/></td>
   </tr>
-
 </table>
 
+## 演示、源码与商业合作
 
-## 联系方式与商业合作
-
+- Releases / 演示 APK：<https://github.com/alibabamayun888/ddz-zhajinhua-card-lobby/releases>
+- 公开仓库是项目展示页；完整客户端、服务端、运营后台、数据库和部署文档按商业授权方式交付。
+- 支持品牌替换、界面调整、玩法定制、后台扩展和部署协助。
 - Telegram：[@alibabama401](https://t.me/alibabama401)
 - Email：<ttpoker40@gmail.com>
 
 ## 合规
 
-不提供赌博、私服、外挂、破解或平台审核规避服务。商用需自行取得资质并遵守当地法律与平台规则。未成年人请勿使用。
+不提供赌博、私服、外挂、破解或平台审核规避服务。商用需自行取得资质并遵守当地法律与平台规则。演示环境使用模拟充值，不涉及真实货币。未成年人请勿使用。
 
 ## 搜索关键词
 
@@ -85,24 +87,7 @@
 
 ---
 
-## 繁體中文
+## 其他语言 / Other languages
 
-想找鬥地主源碼、扎金花（拼三張）源碼、棋牌大廳源碼？這套平台七款遊戲共用一個大廳、一套帳號、一套運營後台。
-
-含大廳、房間、匹配、機器人、結算、續局、模擬儲值、活動、公告、排行榜、轉盤、金豬。技術棧：Cocos2d-x Lua + Erlang/OTP 多節點 + PHP/Kohana + MySQL。
-
-演示 APK 與測試帳號見 Releases；完整源碼包與商業授權請聯繫 Telegram @fox_lovemyself。演示使用模擬儲值，不涉及真實貨幣。
-
-關鍵詞：鬥地主源碼 · 扎金花源碼 · 棋牌大廳源碼 · 多人在線棋牌 · Erlang 遊戲服務端
-
----
-
-## English
-
-Looking for Dou Dizhu source, Zha Jin Hua (Pai San Zhang) source, or a full card game lobby source? This platform ships seven games sharing one lobby, one account system and one operations backend.
-
-Includes lobby, rooms, matchmaking, robot players, settlement, continue-game, simulated recharge, activities, notices, rankings, reward wheel and gold-pig rewards. Stack: Cocos2d-x Lua + Erlang/OTP multi-node + PHP/Kohana + MySQL.
-
-Demo APK and test accounts: see [Releases](../../releases). Full source package and commercial license: Telegram @fox_lovemyself. Demo uses simulated recharge only.
-
-Keywords: Dou Dizhu source, Zha Jin Hua source, card game lobby source, multiplayer card game, Erlang game server, matchmaking, robot players, operations backend
+- [繁體中文 README](README.zh-TW.md)
+- [English README](README.en.md)
